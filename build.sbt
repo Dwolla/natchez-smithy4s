@@ -81,7 +81,7 @@ lazy val `natchez-smithy4s` = crossProject(JVMPlatform, JSPlatform, NativePlatfo
         "com.disneystreaming.smithy4s" %%% "smithy4s-json" % smithy4sVersion.value,
         "org.tpolecat" %%% "natchez-core" % "0.3.10",
         "org.tpolecat" %%% "natchez-testkit" % "0.3.10" % Test,
-        "org.scalameta" %%% "munit" % "1.3.6" % Test,
+        "org.scalameta" %%% "munit" % "1.3.7" % Test,
         "org.scalameta" %%% "munit-scalacheck" % "1.3.1" % Test,
         "org.typelevel" %%% "munit-cats-effect" % "2.2.1" % Test,
         "org.typelevel" %%% "scalacheck-effect" % "2.1.0" % Test,
@@ -132,7 +132,7 @@ lazy val `otel4s-smithy4s-metrics` = crossProject(JVMPlatform, JSPlatform, Nativ
         "org.typelevel" %%% "otel4s-sdk-metrics-testkit" % "0.19.5" % Test,
         "org.typelevel" %%% "cats-mtl" % "1.7.0" % Test,
         "org.typelevel" %%% "cats-effect-testkit" % "3.7.1" % Test,
-        "org.scalameta" %%% "munit" % "1.3.6" % Test,
+        "org.scalameta" %%% "munit" % "1.3.7" % Test,
         "org.scalameta" %%% "munit-scalacheck" % "1.3.1" % Test,
         "org.typelevel" %%% "munit-cats-effect" % "2.2.1" % Test,
         "org.typelevel" %%% "scalacheck-effect" % "2.1.0" % Test,
@@ -164,7 +164,7 @@ lazy val `otel4s-smithy4s` = crossProject(JVMPlatform, JSPlatform, NativePlatfor
         "com.dwolla" %%% "tagless-core" % "0.2.8",
         "org.typelevel" %%% "otel4s-sdk-trace-testkit" % "0.19.5" % Test,
         "org.typelevel" %%% "cats-mtl" % "1.7.0" % Test,
-        "org.scalameta" %%% "munit" % "1.3.6" % Test,
+        "org.scalameta" %%% "munit" % "1.3.7" % Test,
         "org.scalameta" %%% "munit-scalacheck" % "1.3.1" % Test,
         "org.typelevel" %%% "munit-cats-effect" % "2.2.1" % Test,
         "org.typelevel" %%% "scalacheck-effect" % "2.1.0" % Test,
@@ -190,7 +190,7 @@ lazy val `cross-redaction-tests` = crossProject(JVMPlatform, JSPlatform, NativeP
   .in(file("cross-redaction-tests"))
   .settings(
     libraryDependencies ++= Seq(
-      "org.scalameta" %%% "munit" % "1.3.6" % Test,
+      "org.scalameta" %%% "munit" % "1.3.7" % Test,
     ),
   )
   .settings(Smithy4sCodegenPlugin.defaultSettings(Test))
