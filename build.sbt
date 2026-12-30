@@ -33,6 +33,9 @@ ThisBuild / githubWorkflowPublishPreamble += WorkflowStep.Run(
   List("echo \"Runner egress IP: $(curl --silent --show-error --max-time 10 https://checkip.amazonaws.com || echo unknown)\""),
   name = Some("Log runner egress IP"),
 )
+// A publish that stalls otherwise runs until GitHub's 6-hour job limit. A release takes about 10
+// minutes, so a stall fails within the half hour and the job can be re-run.
+ThisBuild / githubWorkflowPublishTimeoutMinutes := Some(30)
 ThisBuild / githubWorkflowBuildMatrixExclusions ++= Seq(
   // smithy4s publishes Scala Native artifacts for Scala 3 only, so every Native project here is
   // Scala 3 only, and sbt's `++ 2.13` leaves them all at Scala 3. The cell would only repeat the
